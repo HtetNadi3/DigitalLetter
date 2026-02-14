@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #fdfaf5;
+  --foreground: #2b2118;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-cream-50 text-cocoa-600 font-sans antialiased;
+}
+
+main {
+  min-height: 100vh;
+}
+
+.paper-surface {
+  @apply bg-cream-100 shadow-soft-card rounded-3xl border border-cream-200;
+}
+
+.letter-body {
+  @apply font-serif leading-relaxed text-lg text-cocoa-600;
+}
+
+.soft-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.soft-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.soft-scroll::-webkit-scrollbar-thumb {
+  background: rgba(149, 117, 95, 0.4);
+  border-radius: 999px;
+}
+
