@@ -4,21 +4,17 @@ import dynamic from "next/dynamic";
 import { PenSquare, KeyRound } from "lucide-react";
 
 const DynamicLetterForm = dynamic(
-  () => import("@/components/LetterForm").then((mod) => mod.LetterForm),
+  () => import("@/components/LetterFormClient"),
   { ssr: false },
 );
 
-const AnimatedSection = dynamic(
-  () =>
-    import("@/components/AnimatedSection").then((mod) => mod.AnimatedSection),
-  { ssr: false },
-);
+const AnimatedSection = dynamic(() => import("@/components/AnimatedSection"), {
+  ssr: false,
+});
 
-const AnimatedButton = dynamic(
-  () =>
-    import("@/components/AnimatedSection").then((mod) => mod.AnimatedButton),
-  { ssr: false },
-);
+const AnimatedButton = dynamic(() => import("@/components/AnimatedButton"), {
+  ssr: false,
+});
 
 export default function HomePage() {
   return (
@@ -113,7 +109,7 @@ export default function HomePage() {
           </div>
           {/* Client-only letter form (dynamic import to avoid server-only runtime issues) */}
           <div className="mt-4">
-            <DynamicLetterForm onSubmit={() => { /* TODO: handle letter form submission */ }} />
+            <DynamicLetterForm />
           </div>
         </div>
       </AnimatedSection>

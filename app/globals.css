@@ -12,14 +12,7 @@ body {
   height: 100%;
 }
 
-body {
-  @apply bg-cream-50 text-cocoa-600 font-sans antialiased;
-}
-
-main {
-  min-height: 100vh;
-}
-
+/* Custom Paper/Letter Styles */
 .paper-surface {
   @apply bg-cream-100 shadow-soft-card rounded-3xl border border-cream-200;
 }
@@ -40,4 +33,3 @@ main {
   background: rgba(149, 117, 95, 0.4);
   border-radius: 999px;
 }
-
