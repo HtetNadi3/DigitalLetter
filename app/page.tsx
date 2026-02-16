@@ -108,9 +108,9 @@ export default function HomePage() {
             </p>
           </div>
           {/* Client-only letter form (dynamic import to avoid server-only runtime issues) */}
-          <div className="mt-4">
+          {/* <div className="mt-4">
             <DynamicLetterForm />
-          </div>
+          </div> */}
         </div>
       </AnimatedSection>
     </div>
